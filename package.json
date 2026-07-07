@@ -1,0 +1,23 @@
+{
+  "name": "linkedin-gmail-job-automation",
+  "version": "1.0.0",
+  "description": "Automated LinkedIn job search, email extractor, and Gmail applier.",
+  "main": "dist/index.js",
+  "scripts": {
+    "login": "ts-node src/login.ts",
+    "scrape-dry": "ts-node src/scraper.ts --dry-run",
+    "mail-test": "ts-node src/mailer.ts --test",
+    "start": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "nodemailer": "^6.9.13",
+    "playwright": "^1.45.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.9",
+    "@types/nodemailer": "^6.4.15",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.2"
+  }
+}
